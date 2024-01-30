@@ -16,7 +16,8 @@
 ✔️ 패스워드 초기화  
 
 ### ERD
-![도서 쇼핑몰.jpg](..%2F..%2F..%2FDesktop%2F%EB%8F%84%EC%84%9C%20%EC%87%BC%ED%95%91%EB%AA%B0.jpg)
+![도서 쇼핑몰](https://github.com/jihwooon/book-store/assets/68071599/6e02c725-235a-45a9-961c-2d7967027527)
+<br><br><br>
 
 ### Tech Stack
 - Node.js
