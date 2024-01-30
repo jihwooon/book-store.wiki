@@ -1,32 +1,36 @@
-# Book Store
+# 🌟프로젝트 소개 
+
+## 서비스 기획 배경
 이는 Node.js, Express 및 TypeScript로 구축된 서점 애플리케이션용 REST API입니다.   
 이는 도서에 대한 CRUD 작업을 제공하고 다음 기능에 대한 API 엔드포인트를 포함합니다.
 
-- 책 목록 조회
-- 개별 도서 조회
-- 도서 검색/필터링
-- 신간 도서 조회
-- 카테고리별 도서 조회
-- 카테고리별 신간 도서 조회
-- 회원가입
-- 로그인
-- 패스워드 초기화
+### 주요 기능
+✔️ 책 목록 조회  
+✔️ 개별 도서 조회  
+✔️ 도서 검색/필터링  
+✔️ 신간 도서 조회  
+✔️ 카테고리별 도서 조회  
+✔️ 카테고리별 신간 도서 조회  
+✔️ 회원가입  
+✔️ 로그인  
+✔️ 패스워드 초기화  
+
+### ERD
+![도서 쇼핑몰.jpg](..%2F..%2F..%2FDesktop%2F%EB%8F%84%EC%84%9C%20%EC%87%BC%ED%95%91%EB%AA%B0.jpg)
 
 ### Tech Stack
 - Node.js
+  - TypeScript를 브라우저 환경이 아닌 런타임 환경에서 실행 하기 위해서 Node.js를 선택함
 - Express
+  - Node.js 프레임워크로 편리하고 쉽게 사용할 수 있음
 - TypeScript
+  - 정적 타입 언어의 강점과 타입 안정성으로 버그/에러에 대한 트러블 슈팅을 유연하게 대처해야 함
 - MariaDB
+  - RDBMS가 NoSQL보다 테이블 관리가 쉽고 성능상 더 적합함
 
-### Getting Started
-- Repository 복제합니다.
-- `npm install` 을 실행하여 dependencies 항목 설치합니다.
-- `npm run docker:up`을 실행하여 MariaDB 이미지를 다운 받고 Docker 컨테이너를 실행합니다.
-- `/server/resources` 에서 SQLScript 실행하여 MariaDB 데이터베이스에 데이터를 추가합니다.
-- `npm start`를 실행하여 개발 서버를 시작합니다.
 
-### API Documentation
-출시 예정 - API 경로 및 매개변수가 여기에 문서화됩니다.
-
-### Running Tests
-Jest로 테스트를 실행하려면 `npm test`를 실행하세요.
+## ⚙️Trouble Shooting
+1. 테스트 실행 완료 후 데이터베이스 파일이 닫힌 상태에서 import 오류
+2. Docker Compose로 데이터베이스 구성
+3. QueryString boolean 타입으로 변환하는 함수를 생성
+4. jest-mock 사용을 수정
